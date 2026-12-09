@@ -81,6 +81,12 @@ Everything profiled for Fraudio is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Fraudio Webhooks](https://apis.io/asyncapis/fraudio/fraudio-webhooks/)
+
 #### JSON Schema (6)
 
 The data models the API reads and writes.
