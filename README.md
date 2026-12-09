@@ -72,9 +72,37 @@ Fraudio is an Amsterdam-based payments fraud detection and financial-crime scale
 
 Everything profiled for Fraudio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fraudio/](https://apis.io/providers/fraudio/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [Fraudio API](https://apis.io/apis/fraudio/fraudio-api-2/) — Fraudio provides a real‑time fraud scoring API accessible at the central API host.
+- [Fraudio API](https://apis.io/apis/fraudio/fraudio-api/) — Fraudio API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PostV1TransactionsAccountBankTransfersRequest](https://apis.io/schemas/fraudio/fraudio-post-v1-transactions-account-bank-transfers-request/)
+- [PostV1TransactionsChargebacksRequest](https://apis.io/schemas/fraudio/fraudio-post-v1-transactions-chargebacks-request/)
+- [PostV1TransactionsDisputeEventsRequest](https://apis.io/schemas/fraudio/fraudio-post-v1-transactions-dispute-events-request/)
+- [PostV1TransactionsPaymentFraudScoreRequest](https://apis.io/schemas/fraudio/fraudio-post-v1-transactions-payment-fraud-score-request/)
+- [PostV1TransactionsPostAuthRequest](https://apis.io/schemas/fraudio/fraudio-post-v1-transactions-post-auth-request/)
+- [PostV1TransactionsScoreRequest](https://apis.io/schemas/fraudio/fraudio-post-v1-transactions-score-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fraudio Context](https://apis.io/jsonld/fraudio/fraudio-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fraudio API Rules](https://apis.io/rules/fraudio/fraudio-rules/)
 
 #### Security (1)
 
@@ -87,11 +115,18 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.fraudio.com)
+- [Documentation](https://docs.fraudio.com/)
+- [Getting started](https://docs.fraudio.com/1.0/quickstart)
+- [Pricing](https://www.fraudio.com/pricing)
+- [Changelog](https://docs.fraudio.com/changelog)
 - [Blog](https://www.fraudio.com/blog)
+- [Terms of service](https://www.fraudio.com/terms-of-service)
+- [Privacy policy](https://www.fraudio.com/privacy-policy)
+- [Status](https://status.fraudio.com/)
 
 ## API Evangelist rating
 
-**Kin Score 3.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 2.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -125,8 +160,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.0** — Payments
+**Regulatory alignment 0.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fraudio/](https://apis.io/providers/fraudio/).
 
